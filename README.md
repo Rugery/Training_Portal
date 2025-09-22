@@ -10,7 +10,7 @@ Una aplicación web fullstack para un portal de entrenamiento interactivo que pe
 - **Spring Data JPA** para persistencia de datos
 - **PostgreSQL** como base de datos
 - **MapStruct** para mapeo de objetos
-- **Lombok** para reducir código boilerplate
+- **Lombok** para reducir código 
 - **SpringDoc OpenAPI** para documentación de API
 - **Spring Boot Mail** para funcionalidades de email
 
